@@ -1,5 +1,11 @@
 # MARKOV / Stochastic Pattern Generator
 
+<!-- CDL brand -->
+<a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="cdl-mark.svg" alt="Circuit Drift Labs" width="48" height="48"></a>
+
+[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/) · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL_BRANDING.md)
+<!-- /CDL brand -->
+
 A browser instrument for controlled chance: shape a Markov transition matrix into evolving rhythms and melodies, monitor through a built-in synth, or send timestamped MIDI to your DAW or hardware.
 
 **App:** https://djshellshoxxx.github.io/Markov-Stochastic-Pattern-Generator/

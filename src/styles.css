@@ -1,16 +1,16 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=IBM+Plex+Mono:wght@400;450;500;600&display=swap");
+450;500;550;600;650;700&family=IBM+Plex+Mono:wght@400;450;500;600&display=swap");
 :root {
-  font-family: "DM Sans", sans-serif;
-  color: #e5e9e7;
-  background: #0d1115;
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:#e6e8ec;
+  background:#0e1116;
   font-synthesis: none;
   font-weight: 400;
-  --surface: #141a1f;
-  --border: #2a3339;
-  --muted: #9aa6ad;
-  --accent: #b4f272;
+  --surface: #171b22;
+  --border: #2a303a;
+  --muted: #8a929e;
+  --accent: #e8532a;
   --mono: "IBM Plex Mono", monospace;
-  --text: #e5e9e7;
+  --text: #e6e8ec;
   --radius: 8px;
   color-scheme: dark;
 }
@@ -1389,3 +1389,6 @@ kbd {
 
 .cdl-home{color:var(--text,#dce3eb);font-size:12px;white-space:nowrap;text-decoration:none}.cdl-home:hover{text-decoration:underline}
 .sound-check{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0 12px;font-size:12px;color:var(--muted,#a0aab6)}
+
+/* CDL neutral page background; product layout and signal colours are retained. */
+body { background-color: #0e1116; background-image: none; }
